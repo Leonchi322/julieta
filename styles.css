@@ -623,3 +623,343 @@ ul {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta
+$ git init
+Initialized empty Git repository in C:/Users/Alumnos/Desktop/julieta/.git/
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$ code .
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$ git status
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        index.html
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$ git add index.html
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$ git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   index.html
+
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$ git commit-m "agregado de index"
+git: 'commit-m' is not a git command. See 'git --help'.
+
+The most similar command is
+        commit-tree
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$ git commit -m "agregado de inex"
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: unable to auto-detect email address (got 'Alumnos@DESKTOP-585F9NL.(none)')
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$ git config --global user.email "leonalbornoz32@gmail.com"
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$ git commit -m "agregado de index"
+[master (root-commit) a1f8470] agregado de index
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 index.html
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$ git config --global user.name "leonalbornoz"
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$ git log
+commit a1f84701a6d4fc78b87ea3dcc111eb41189e3e7b (HEAD -> master)
+Author: unknown <leonalbornoz32<U+0091>2@gmail.com>
+Date:   Wed Jun 17 20:32:58 2026 -0300
+
+    agregado de index
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$ git status
+On branch master
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        styles.css
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$ git diff index.html
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$ git diff index.html
+diff --git a/index.html b/index.html
+index e69de29..2b5975c 100644
+--- a/index.html
++++ b/index.html
+@@ -0,0 +1,13 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    <h1>
++        jsjhjhdjh
++    </h1>
++</body>
++</html>
+\ No newline at end of file
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$ git status
+On branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   index.html
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        styles.css
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$ git add "index.html"
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$ git add "styles.css"
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$ git status
+On branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   index.html
+        new file:   styles.css
+
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$ git restore --stage styles.css
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$ git status
+On branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   index.html
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        styles.css
+
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$ git restore --staged index.html
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$ git status
+On branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   index.html
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        styles.css
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$ git add .
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$ git status
+On branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   index.html
+        new file:   styles.css
+
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$ git commit -m "agregado de estilos"
+[master 433bec3] agregado de estilos
+ 2 files changed, 13 insertions(+)
+ create mode 100644 styles.css
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$ git status
+On branch master
+nothing to commit, working tree clean
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$ git log
+commit 433bec3ea002d610ec38cbf849a177752ae663e0 (HEAD -> master)
+Author: leonalbornoz <leonalbornoz32<U+0091>2@gmail.com>
+Date:   Wed Jun 17 20:44:14 2026 -0300
+
+    agregado de estilos
+
+commit a1f84701a6d4fc78b87ea3dcc111eb41189e3e7b
+Author: unknown <leonalbornoz32<U+0091>2@gmail.com>
+Date:   Wed Jun 17 20:32:58 2026 -0300
+
+    agregado de index
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$ git status
+On branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   index.html
+        modified:   styles.css
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        script.js
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$ git add .
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$ git status
+On branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   index.html
+        new file:   script.js
+        modified:   styles.css
+
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$ git commit -m "cree el html"
+[master ef2ad51] cree el html
+ 3 files changed, 1200 insertions(+), 7 deletions(-)
+ create mode 100644 script.js
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$ git status
+On branch master
+nothing to commit, working tree clean
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$ git log
+commit ef2ad51b167014042c84f75f87aa2391a38a78bd (HEAD -> master)
+Author: leonalbornoz <leonalbornoz32<U+0091>2@gmail.com>
+Date:   Wed Jun 17 21:32:41 2026 -0300
+
+    cree el html
+
+commit 433bec3ea002d610ec38cbf849a177752ae663e0
+Author: leonalbornoz <leonalbornoz32<U+0091>2@gmail.com>
+Date:   Wed Jun 17 20:44:14 2026 -0300
+
+    agregado de estilos
+
+commit a1f84701a6d4fc78b87ea3dcc111eb41189e3e7b
+Author: unknown <leonalbornoz32<U+0091>2@gmail.com>
+Date:   Wed Jun 17 20:32:58 2026 -0300
+
+    agregado de index
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$ git restore --stage "agregado de index"
+error: pathspec 'agregado de index' did not match any file(s) known to git
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$ git status
+On branch master
+nothing to commit, working tree clean
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$ git log
+commit ef2ad51b167014042c84f75f87aa2391a38a78bd (HEAD -> master)
+Author: leonalbornoz <leonalbornoz32<U+0091>2@gmail.com>
+Date:   Wed Jun 17 21:32:41 2026 -0300
+
+    cree el html
+
+commit 433bec3ea002d610ec38cbf849a177752ae663e0
+Author: leonalbornoz <leonalbornoz32<U+0091>2@gmail.com>
+Date:   Wed Jun 17 20:44:14 2026 -0300
+
+    agregado de estilos
+
+commit a1f84701a6d4fc78b87ea3dcc111eb41189e3e7b
+Author: unknown <leonalbornoz32<U+0091>2@gmail.com>
+Date:   Wed Jun 17 20:32:58 2026 -0300
+
+    agregado de index
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$ git commit -m "cree el css"
+On branch master
+nothing to commit, working tree clean
+
+Alumnos@DESKTOP-585F9NL MINGW64 ~/Desktop/julieta (master)
+$ git log
+commit ef2ad51b167014042c84f75f87aa2391a38a78bd (HEAD -> master)
+Author: leonalbornoz <leonalbornoz32<U+0091>2@gmail.com>
+Date:   Wed Jun 17 21:32:41 2026 -0300
+
+    cree el html
+
+commit 433bec3ea002d610ec38cbf849a177752ae663e0
+Author: leonalbornoz <leonalbornoz32<U+0091>2@gmail.com>
+Date:   Wed Jun 17 20:44:14 2026 -0300
+
+    agregado de estilos
+
+commit a1f84701a6d4fc78b87ea3dcc111eb41189e3e7b
+Author: unknown <leonalbornoz32<U+0091>2@gmail.com>
+Date:   Wed Jun 17 20:32:58 2026 -0300
+
+    agregado de index
+ */
